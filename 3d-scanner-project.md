@@ -2,11 +2,11 @@
 
 ## Project overview
 
-For this project, Matthew Ma, Blair Wen, and I built a scanner that can measure how far away an object is from different angles. We used a motor to rotate the scanner while the distance sensor checked the distance to objects. Moving the scanner lets it collect readings in more than one direction, which is an important part of making a 3D scan.
+For this project, Matthew Ma, Blair Wen, and I built a scanner that can measure how far away an object is from different angles. We used a motor to rotate the scanner while the distance sensor checked the distance to objects. Moving the scanner lets it collect readings in more than one direction, which is an important part of making a 3D scan. Our goal was to learn how the movement and the measurements could work together. We approached the project in stages, first exploring how to turn a sensor and then working on the motor circuit and distance sensor separately. This made the project easier to test because each part had its own job.
 
 ## How the motor helps the scanner
 
-The stepper motor moves the scanner a small amount at a time. As it turns, the distance sensor can take a reading, then the motor can move again to scan the next direction. By repeating this process, the scanner can measure objects around it instead of only looking straight ahead.
+The stepper motor moves the scanner a small amount at a time. As it turns, the distance sensor can take a reading, then the motor can move again to scan the next direction. By repeating this process, the scanner can measure objects around it instead of only looking straight ahead. The direction of the sensor matters just as much as the distance: a reading needs an angle or position attached to it to describe where the object was detected. One sweep can describe a slice of the surroundings; collecting more information from other positions would be needed to build toward a three-dimensional model.
 
 ## The Steps
 
@@ -14,11 +14,11 @@ At first, I considered using a servo motor. A normal servo is limited to moving 
 
 I used AI to help me make and understand the first version of the motor code. Then I tested the code with the circuit and changed it until the motor moved correctly. The code sends a direction signal and repeated step signals so the NEMA 17 turns a small amount at a time.
 
-For the breadboard wiring, we used the power and ground rails to organize the circuit. The Arduino and motor driver shared a common ground. The motor connected to a stepper-motor driver, rather than directly to the Arduino, and the driver connected to the NEMA 17. The Arduino's direction wire went to digital pin 2, and the step wire went to digital pin 3, matching the code. This wiring let the Arduino tell the motor driver when and which way to move the scanner.
+For the breadboard wiring, we used the power and ground rails to organize the circuit. The Arduino and motor driver shared a common ground. The motor connected to a stepper-motor driver, rather than directly to the Arduino, and the driver connected to the NEMA 17. The Arduino's direction wire went to digital pin 2, and the step wire went to digital pin 3, matching the code. This wiring let the Arduino tell the motor driver when and which way to move the scanner. I learned to follow each connection from its source to its destination instead of looking at all the wires as one complicated circuit. The motor driver handles the motor's power while the Arduino sends the control signals, so both correct wiring and matching pin numbers in the code matter.
 
 ## Teamwork
 
-Matthew Ma, Blair Wen, and I worked together on the motor movement and the scanning system. We used the code below to control the motor so the scanner could move while measuring how far away an object was.
+Matthew Ma, Blair Wen, and I worked together on the motor movement and the scanning system. We used the code below to test the motor movement needed for the scanner. Working together helped us divide a large project into smaller problems: understanding the circuit, getting the motor to respond, and investigating distance measurements. The code shown here is a motor test, so it does not by itself read the sensor or produce a finished scan.
 
 ## Motor code
 
@@ -51,7 +51,7 @@ void loop() {
 
 This video shows the scanner measuring an object while it moves through different angles. Our group experimented with distance sensors to measure how far away an object is. Our later Sharp infrared sensor uses reflected infrared light to produce an analog signal; the earlier ultrasonic sensor used an echo to measure distance. The NEMA 17 stepper motor turns the sensor a little at a time, so the system can collect distance readings from more than one direction instead of only scanning straight ahead.
 
-I found that the best range for this scanner is about **10–15 cm**. At that distance, the sensor gave the clearest and most consistent readings while the motor rotated. Keeping the object in this range helps the scanner make a more reliable picture of its shape and position.
+I found that the best range for this scanner is about **10–15 cm**. At that distance, the sensor gave the clearest and most consistent readings while the motor rotated. Keeping the object in this range helps the scanner collect more useful measurements of its surroundings. A future test would compare repeated readings against a ruler at several distances and record how different surfaces affect the result. That would help us tell whether changes in the output are caused by the object moving or by variation in the sensor readings.
 
 <video controls playsinline preload="metadata" width="100%"><source src="https://steeveenshii.github.io/3d-scanner-scan-demo.mp4" type="video/mp4">Your browser does not support the video tag.</video>
 
@@ -100,6 +100,6 @@ If I did this project again, I would improve the cable management from the begin
 
 ![Our scanner motor and driver setup, with wires connecting the Arduino and stepper motors](scanner-motor-setup.jpg)
 
-I would plan where each component goes before wiring it, use appropriately sized wires, label the connections, and group wires neatly so that power, ground, and control signals are easier to trace. I would also secure the cables away from moving motor parts and make sure they have enough slack to move without pulling on a connection. Better cable management would make the prototype easier to test, maintain, and explain to someone else.
+I would plan where each component goes before wiring it, use appropriately sized wires, label the connections, and group wires neatly so that power, ground, and control signals are easier to trace. I would also secure the cables away from moving motor parts and make sure they have enough slack to move without pulling on a connection. Better cable management would make the prototype easier to test, maintain, and explain to someone else. For example, labels at both ends of a wire would help me trace a connection without guessing, and grouping wires by their purpose would make it easier to find the control wires during a test. I would leave room to reach the driver and connectors, because a neat layout should still allow the circuit to be inspected and changed with the power disconnected.
 
 The photo documents our motor and driver setup. It reminds me that the physical layout is part of the design too: even when the code is correct, loose or confusing connections can make troubleshooting take longer.
