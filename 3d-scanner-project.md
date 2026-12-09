@@ -54,3 +54,20 @@ This video shows the scanner measuring an object while it moves through differen
 I found that the best range for this scanner is about **10–15 cm**. At that distance, the sensor gave the clearest and most consistent readings while the motor rotated. Keeping the object in this range helps the scanner make a more reliable picture of its shape and position.
 
 <video controls playsinline preload="metadata" width="100%"><source src="https://steeveenshii.github.io/3d-scanner-scan-demo.mp4" type="video/mp4">Your browser does not support the video tag.</video>
+
+
+## What I learned from building the scanner
+
+This project helped me understand how hardware and code have to work together. The Arduino sends signals, but the wiring and motor driver have to carry those signals to the motor correctly. I learned to think about the direction pin, step pin, power, and ground as separate parts of one system.
+
+A stepper motor moves in small steps. In our motor code, pin 2 sets the direction and pin 3 sends repeated pulses. Each pulse tells the driver to move the motor another step. The 1,500 microsecond delays set the timing of those pulses. Changing the delay would change how quickly the pulses are sent, so I would test any change carefully.
+
+## Testing and improving the design
+
+Our first idea used a servo, but its limited range made it difficult to scan all the way around. Switching to a NEMA 17 stepper motor gave us a way to make a full rotation in controlled steps. We also learned that a distance reading depends on where the sensor is pointing and how far away the object is. For our setup, the best range was about 10–15 cm.
+
+This project is a prototype. Taking distance readings at different angles is a step toward a 3D scan, but making a complete model would also require recording the readings with their positions and processing them. I would like to investigate how to save and display those readings and test how the result changes with different distances and step sizes.
+
+## Reflection on teamwork and AI
+
+Matthew Ma, Blair Wen, and I worked together on the motor and scanning system. I used AI to help me make and understand the motor code, then connected the explanation to the circuit and tested the movement. This taught me to break a bigger project into smaller parts: wire the components, make the motor move, take distance readings, and then think about how those readings could form a scan. Next time I want to document each test and its result so I can see which changes improve the scanner.
