@@ -92,3 +92,14 @@ A useful next test would be to place an object at measured distances, compare re
 ### My contribution and use of AI
 
 I worked with Matthew Ma and Blair Wen on the scanner and motor system. I used AI to help make and understand the motor code, including which pins set the direction and send step signals. The code on this page is our motor test: it controls movement but does not itself read the distance sensor. Matthew's journal helped me revisit our group's troubleshooting and organize the process into stages. My next goal is to understand how to record each distance together with the sensor's angle and test whether repeated scans agree.
+
+
+## What I would improve: cable management
+
+If I did this project again, I would improve the cable management from the beginning. In the photo below, the motor, driver board, Arduino, and power connections have several long wires crossing the table. That made the circuit harder to follow when we were checking connections and troubleshooting.
+
+![Our scanner motor and driver setup, with wires connecting the Arduino and stepper motors](scanner-motor-setup.jpg)
+
+I would plan where each component goes before wiring it, use appropriately sized wires, label the connections, and group wires neatly so that power, ground, and control signals are easier to trace. I would also secure the cables away from moving motor parts and make sure they have enough slack to move without pulling on a connection. Better cable management would make the prototype easier to test, maintain, and explain to someone else.
+
+The photo documents our motor and driver setup. It reminds me that the physical layout is part of the design too: even when the code is correct, loose or confusing connections can make troubleshooting take longer.
