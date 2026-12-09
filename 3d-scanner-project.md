@@ -49,7 +49,7 @@ void loop() {
 
 ## Scanner range test
 
-This video shows the scanner measuring an object while it moves through different angles. The distance sensor sends out a signal, waits for it to return from the object, and uses that time to calculate how far away the object is. The NEMA 17 stepper motor turns the sensor a little at a time, so the system can collect distance readings from more than one direction instead of only scanning straight ahead.
+This video shows the scanner measuring an object while it moves through different angles. Our group experimented with distance sensors to measure how far away an object is. Our later Sharp infrared sensor uses reflected infrared light to produce an analog signal; the earlier ultrasonic sensor used an echo to measure distance. The NEMA 17 stepper motor turns the sensor a little at a time, so the system can collect distance readings from more than one direction instead of only scanning straight ahead.
 
 I found that the best range for this scanner is about **10–15 cm**. At that distance, the sensor gave the clearest and most consistent readings while the motor rotated. Keeping the object in this range helps the scanner make a more reliable picture of its shape and position.
 
@@ -71,3 +71,24 @@ This project is a prototype. Taking distance readings at different angles is a s
 ## Reflection on teamwork and AI
 
 Matthew Ma, Blair Wen, and I worked together on the motor and scanning system. I used AI to help me make and understand the motor code, then connected the explanation to the circuit and tested the movement. This taught me to break a bigger project into smaller parts: wire the components, make the motor move, take distance readings, and then think about how those readings could form a scan. Next time I want to document each test and its result so I can see which changes improve the scanner.
+
+
+## Developing the scanner: motors, wiring, and testing
+
+Our project began with a small scanning idea: turn a distance sensor and collect readings from different directions. A servo can sweep the sensor across a limited angle, which is useful for testing one scanning plane. We then explored a NEMA 17 stepper motor because it can rotate continuously in controlled steps. The goal was to understand motor movement and distance sensing separately before combining them into a more complete scanner.
+
+### Troubleshooting the stepper motor
+
+Matthew's notes document that our group spent about two classes troubleshooting the motor. During an early test, a driver produced smoke and some wire insulation melted, so the circuit was unplugged. We suspected a current-limit or wiring problem, but the damage alone did not establish the exact cause. This showed us why it is important to disconnect power before changing wiring, replace damaged parts, and check the driver's current limit and connections before another test.
+
+The Arduino provides control signals, while the motor driver switches power to the motor coils. The motor supply and the Arduino's logic supply have different jobs. Their grounds need a shared reference, while their positive supplies stay separate. Our group also investigated the driver's SLEEP and RESET connections and replaced a faulty driver. After troubleshooting, we got one stepper motor running with a test program.
+
+### Testing the distance sensor
+
+The group also worked on a Sharp infrared distance sensor separately. Unlike the ultrasonic sensor we first explored, it uses reflected infrared light and produces an analog voltage. The Arduino can read that voltage, but turning it into a reliable distance requires calibration against known measurements. In our testing, about **10–15 cm** was the best range. The sensor's published range and the range that works best in our particular setup are different things.
+
+A useful next test would be to place an object at measured distances, compare repeated readings with a ruler, and record how the readings change for different surfaces. We can then connect readings to the motor's position. A single sweep gives measurements in one plane; a complete 3D model needs additional position information and processing.
+
+### My contribution and use of AI
+
+I worked with Matthew Ma and Blair Wen on the scanner and motor system. I used AI to help make and understand the motor code, including which pins set the direction and send step signals. The code on this page is our motor test: it controls movement but does not itself read the distance sensor. Matthew's journal helped me revisit our group's troubleshooting and organize the process into stages. My next goal is to understand how to record each distance together with the sensor's angle and test whether repeated scans agree.
