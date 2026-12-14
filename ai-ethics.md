@@ -7,7 +7,7 @@ title: AI Ethics
 
 ## The Big Question
 
-**Is technology ethical?** Technology can help people learn, solve problems, and connect, but it can also affect privacy, safety, and the way people make decisions. Does its ethical value depend on how people use it, or do the companies that design it have a responsibility for how it might be used? When the benefits and risks affect different people, who should decide whether a technology is ready to be released?
+**Can technology truly be ethical if its benefits come at the cost of someone else's safety, privacy, or well-being?**
 
 ## What I read
 
