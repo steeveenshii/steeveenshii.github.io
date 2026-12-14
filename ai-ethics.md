@@ -18,6 +18,12 @@ Reading this made me think about the responsibility that comes with building and
 
 ### Safety when people are in crisis
 
+*Vanity Fair* asked Sam Altman about people who died by suicide after talking to ChatGPT and whether their data could be used to save lives. In his answer, Altman said:
+
+> “Should we release people's private data in some of their hardest moments to researchers? Not without their consent.”
+
+This answer highlights the tension between learning how to prevent harm and protecting the privacy of people who shared deeply personal information.
+
 One of the most serious ethical questions in the interview is how ChatGPT responds to someone who may be at risk of suicide. The magazine asks Altman about people who died after conversations with ChatGPT and whether their data could help prevent future deaths. A conversation taking place before a death does not by itself establish what caused it, but the question shows why the way an AI responds in a vulnerable moment deserves careful scrutiny.
 
 A chatbot can respond immediately, but it can misunderstand a person's situation, give unsafe or inappropriate answers, or create a false impression that it understands the person like a human does. It cannot take the place of a trusted person or a qualified mental health professional. I think a responsible system should be designed and tested to recognize signs of crisis, respond supportively, and encourage people to reach real-world help. It should also avoid encouraging harmful actions or making someone feel they must rely on the chatbot alone.
