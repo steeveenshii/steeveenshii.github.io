@@ -33,6 +33,10 @@ Companies may want more data to develop and improve their products, but people s
 
 The interview made me think about whether companies might face pressure to prioritize growth over safety. I think their promises should be judged by evidence, independent review, and their actions. For my own projects, responsible AI use means acknowledging its help, protecting private information, checking its output, and making my own decisions.
 
+## A question for you
+
+**Is technology ethical?** Technology can help people learn, solve problems, and connect, but it can also affect privacy, safety, and the way people make decisions. Does its ethical value depend on how people use it, or do the companies that design it have a responsibility for how it might be used? When the benefits and risks affect different people, who should decide whether a technology is ready to be released?
+
 *Source: “The New Establishment,”* Vanity Fair, *Autumn 2026, pages 50–51 and 62.*
 
 <details>
