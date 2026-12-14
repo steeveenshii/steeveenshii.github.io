@@ -23,11 +23,17 @@ ChatGPT can help people learn, brainstorm, and understand code. I have used it t
 
 This raises a difficult question: how can companies learn from harmful experiences while protecting people's privacy? A conversation before a death does not by itself establish its cause, but chatbot responses during a crisis deserve careful investigation. A chatbot can misunderstand a person and cannot replace a trusted person or mental health professional. I think companies should test their systems, respond supportively, encourage real-world help, and be accountable for safety failures.
 
+## Technology, AI, and privacy
+
+Another part of the issue that stood out to me was the profile of Apple's John Ternus on page 62. The article presents Apple's strict data-privacy policies as a challenge for its AI development. That made me think about a bigger ethical question: how can technology companies make AI useful while still protecting people's personal information?
+
+Companies may want more data to develop and improve their products, but people should understand how their information is used and have meaningful choices about sharing it. I do not think the article proves that privacy and AI cannot coexist. Instead, it shows why technology companies need to explain their decisions and consider users' privacy as part of their designs.
+
 ## My reflection
 
 The interview made me think about whether companies might face pressure to prioritize growth over safety. I think their promises should be judged by evidence, independent review, and their actions. For my own projects, responsible AI use means acknowledging its help, protecting private information, checking its output, and making my own decisions.
 
-*Source: “The New Establishment,”* Vanity Fair, *Autumn 2026, pages 50–51.*
+*Source: “The New Establishment,”* Vanity Fair, *Autumn 2026, pages 50–51 and 62.*
 
 ![The New Establishment introduction and Sam Altman profile](vanity-fair-page-50.jpg)
 
