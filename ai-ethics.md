@@ -7,7 +7,7 @@ title: AI Ethics
 
 ## What I read
 
-I read two pages from *Vanity Fair*'s Autumn 2026 “The Return of the New Establishment.” The magazine describes rapid changes in technology, politics, and culture, and asks what happens when a small number of people hold so much influence. Its list places OpenAI CEO Sam Altman first and examines both the potential and the risks of AI.
+When I was reading *Vanity Fair*'s Autumn 2026 “The Return of the New Establishment,” a section about Sam Altman stood out to me. The magazine describes rapid changes in technology, politics, and culture, and asks what happens when a small number of people hold so much influence. Its list places OpenAI CEO Sam Altman first and examines both the potential and the risks of AI.
 
 In an edited interview, Altman says AI could lead to benefits such as advances in medicine, while acknowledging that technology can cause harm. He also says governments should limit private companies' power and that AI companies should work together. These are his views, and their success should be judged by what companies actually do.
 
