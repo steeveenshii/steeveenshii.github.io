@@ -32,4 +32,8 @@ The interview raises a difficult question about safety and business incentives: 
 
 For my own projects, responsible AI use means being honest about where AI helped me, protecting private information, checking the output, and making my own decisions. AI can support my learning, but it should not replace the effort to understand what I build or my connections with other people. The article made me see that a useful tool can create real benefits while still raising questions about who controls it and who is affected by its mistakes.
 
-*Source: “The New Establishment,”* Vanity Fair, *Autumn 2026, pages 50–51; summary based on the photographed introduction and interview excerpts.*
+*Source: “The New Establishment,”* Vanity Fair, *Autumn 2026, pages 50–51.*
+
+![The New Establishment introduction and Sam Altman profile](vanity-fair-page-50.jpg)
+
+![The New Establishment interview with Sam Altman](vanity-fair-page-51.jpg)
