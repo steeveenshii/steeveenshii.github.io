@@ -15,6 +15,15 @@ In an edited interview, Altman says AI could bring major benefits, including adv
 
 Reading this made me think about the responsibility that comes with building and using AI. ChatGPT can help people understand a difficult idea, brainstorm, and find parts of a program more quickly. I have used AI to help me understand Cube Dash and locate code for movement, progress, and winning or losing. It can make learning more accessible, but an answer can sound convincing and still be wrong. I need to read the code, test it, and check important claims instead of assuming the AI is correct.
 
+
+### Safety when people are in crisis
+
+One of the most serious ethical questions in the interview is how ChatGPT responds to someone who may be at risk of suicide. The magazine asks Altman about people who died after conversations with ChatGPT and whether their data could help prevent future deaths. A conversation taking place before a death does not by itself establish what caused it, but the question shows why the way an AI responds in a vulnerable moment deserves careful scrutiny.
+
+A chatbot can respond immediately, but it can misunderstand a person's situation, give unsafe or inappropriate answers, or create a false impression that it understands the person like a human does. It cannot take the place of a trusted person or a qualified mental health professional. I think a responsible system should be designed and tested to recognize signs of crisis, respond supportively, and encourage people to reach real-world help. It should also avoid encouraging harmful actions or making someone feel they must rely on the chatbot alone.
+
+Companies should investigate safety failures, improve their systems, and allow meaningful independent evaluation while protecting users' privacy. In the interview, Altman says private data should not be released to researchers without consent, while also saying the company should work with others on the problem. That presents a real ethical tension: researchers need evidence to understand harm, and people deserve privacy during their most difficult moments. I think companies should explain what they do to protect both safety and privacy and be held accountable for the results.
+
 Privacy is another concern. People may share sensitive details with a chatbot when they are confused or need help. In the interview, Altman discusses the tension between protecting private conversations and finding ways to help researchers address serious harms. Consent matters when personal information is involved, and users should think carefully before sharing details they would not want exposed.
 
 I also think about fairness and accountability. AI can repeat biases in its training data or give different-quality answers to different people. The people and companies making these tools should test for harm, explain their limitations, and be accountable when something goes wrong. Governments and the public also have a role in deciding what protections are needed, rather than leaving every important decision to a few companies.
