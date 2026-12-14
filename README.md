@@ -1,6 +1,6 @@
 # Steven's Innovator Journal
 
-**Welcome to my project lab.** I am Steven, a ninth-grade student interested in technology, science, cars, music, and creativity. This site is where I document my ideas, prototypes, and what I learn while building them.
+**Welcome to my project lab.** I am Steven, a sophomore interested in technology, science, cars, music, and creativity. This site is where I document my ideas, prototypes, and what I learn while building them.
 
 ## My Projects
 
@@ -13,7 +13,7 @@
 
 ## Who I Am
 
-I am a 9th grade student who is interested in technology, science, and creativity. I enjoy learning about how technology can solve problems and make people's lives easier. Some of my interests include technology, cars, and music.
+I am a sophomore who is interested in technology, science, and creativity. I enjoy learning about how technology can solve problems and make people's lives easier. Some of my interests include technology, cars, and music.
 
 ## Experiences That Have Shaped Me
 
